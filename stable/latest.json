@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.1",
-    "notes":  "See what\u0027s new in SuccessCompanion 0.3.1.",
-    "pub_date":  "2026-12-09T08:56:10Z",
+    "version":  "0.3.2",
+    "notes":  "See what\u0027s new in SuccessCompanion 0.3.2.",
+    "pub_date":  "2026-12-09T09:25:55Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZFZmZlU0RElUMWFYMHVxTGlZcWVlS3F0WTRJNEhYVDZsUE1oL0lMNHQ5aXo5T2hBNURxRWhTMkFnb2FxS0F1Z01nSmtIUmhvT1ZNUVlpSkIyd0l2S1NaVFBONDJ5WGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA2NTY5CWZpbGU6U3VjY2Vzc0NvbXBhbmlvbl8wLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEKY0gxeVhwVCt2RldVdFQxbXJSZjNkLzBRYmJHUU5oT1dnWkdpazVCOEVFQUZSc29YUXpSM0lmem1RZnAzMVg1SlR0SkpkekdoZENrSUk2YzJKRGpMQXc9PQo=",
-                                             "url":  "https://raw.githubusercontent.com/AcumenFS/successcompanion-releases/main/stable/SuccessCompanion_0.3.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZFZmZlU0RElUMWV5a0gvOGVWZGxTdC93dUpIQW01a3Q2QTJEcGpJNGxKNi9JL2pKR0QxSWRIN285ZGZuMnNBVGtCMkppaE5QcmY2ZzlJNHdNTk1EZlNEYXd3Z1pBWEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA4MzU0CWZpbGU6U3VjY2Vzc0NvbXBhbmlvbl8wLjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIKMlhOUDF1VXRReHdPNTM5b1JvWW9KVC9kdGIvYlhWcUQybjcvekRMaWdZb2RrN0EyUkVSVGNGZzZnYWRjZzFwdUgxcU0ycStlUy9aVXF4eFBGUEl2QkE9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/AcumenFS/successcompanion-releases/main/stable/SuccessCompanion_0.3.2_x64-setup.exe"
                                          }
                   }
 }
